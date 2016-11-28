@@ -8,10 +8,8 @@ NOAA Big Data Project (BDP) Contacts
 - [Mark Paese, NOAA National Environmental Satellite, Data, and Information Service](mailto:mark.paese@noaa.gov)
 
 BDP Collaborating Data Alliances (thus far, others are welcome to join): 
- - [Walt Wells, Open Commons Consortium](mailto:walt@occ-data.org)
- - [Zac Flamig, Open Commons Consortium](mailto:zac.flamig@noaa.gov) 
- - [Jed Sundwall, Amazon Web Services](mailto:jed@amazon.com)
- - [Gavin Adams, Amazon Web Services](mailto:gavinaws@amazon.com)
+ - [Open Commons Consortium](https://occ-data.org) - contacts: [Walt Wells](mailto:walt@occ-data.org) [Zac Flamig] (mailto:zac.flamig@noaa.gov) 
+ - [Amazon Web Services](https://aws.amazon.com/) - contacts: [Jed Sundwall](mailto:jed@amazon.com) [Gavin Adams](mailto:gavinaws@amazon.com)
 
 Other Contributors 
 -  [Jason Geer, The Weather Company](mailto:jason.geer@weather.com)
