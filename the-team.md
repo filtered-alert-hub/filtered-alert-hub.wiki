@@ -4,6 +4,7 @@ Designers and Developers:
 - [Timo Proescholdt, World Meteorological Organization](mailto:tproescholdt@wmo.int)
 
 NOAA Big Data Project (BDP) Contacts:
+- [Ed Kearns, NOAA's Big Data Project](mailto:Ed.Kearns@noaa.gov)
 - [Bob Bunge, NOAA National Weather Service](mailto:robert.bunge@noaa.gov)
 - [Mark Paese, NOAA National Environmental Satellite, Data, and Information Service](mailto:mark.paese@noaa.gov)
 
