@@ -10,8 +10,6 @@ NOAA Big Data Project (BDP) Contacts:
 BDP Data Alliances (thus far, others are welcome to join): 
  - [Open Commons Consortium](http://occ-data.org/) - Contacts: [Walt Wells](mailto:walt@occ-data.org) and [Zac Flamig] (mailto:zac.flamig@noaa.gov) 
  - [Amazon Web Services](https://aws.amazon.com/) - Contacts: [Jed Sundwall](mailto:jed@amazon.com) and [Gavin Adams](mailto:gavinaws@amazon.com)
-
-Other Contacts: 
--  [Jason Geer, The Weather Company](mailto:jason.geer@weather.com)
+ - [IBM](https://aws.amazon.com/) and [The Weather Company](http://www.theweathercompany.com/) - Contact: [Jason Geer](mailto:jason.geer@weather.com) 
 
 Please contact [Eliot Christian](mailto:eliot.j.christian@gmail.com) about getting involved.
