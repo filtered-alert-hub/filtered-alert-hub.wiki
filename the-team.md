@@ -1,7 +1,7 @@
 Designers and Developers:
 - [Eliot Christian, Project Lead for Filtered Alert Hub](mailto:eliot.j.christian@gmail.com)	
 - [Ian Ibbotson, Knowledge Integration Limited](mailto:ian.ibbotson@k-int.com)
-- [Honeycomb Networks](http://www.honeycombnetworks.net/) - Contacts: [Elysa Jones](mailto:ejones@honeycombnetworks.net) and [Tim Grapes](mailto:tgrapes@honeycombnetworks.net)
+- [Honeycomb Networks](http://www.honeycombnetworks.net/) - Contacts: [Elysa Jones](mailto:ejones@honeycombnetworks.net), [Stephen Phillips](mailto:SPhillips@honeycombnetworks.net) and [Tim Grapes](mailto:tgrapes@honeycombnetworks.net)
 - [Hong Kong Observatory (HKO, a WMO Centre)](http://www.hko.gov.hk/) - Contacts: [Armstrong Cheng](mailto:yccheng@hko.gov.hk) and [Yu Fai Tong](mailto:yftong@hko.gov.hk)
 
 NOAA Big Data Project (BDP) Contacts:
