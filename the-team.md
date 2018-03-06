@@ -7,7 +7,7 @@ Team Members:
  - [Hong Kong Observatory (HKO, a WMO Centre)](http://www.hko.gov.hk/) - Contacts: [Armstrong Cheng](mailto:yccheng@hko.gov.hk) and [Yu Fai Tong](mailto:yftong@hko.gov.hk)
  - [IBM](https://aws.amazon.com/) and [The Weather Company (TWC)](http://www.theweathercompany.com/) - Contact: [Jason Geer](mailto:jgeer@us.ibm.com) 
  - [Knowledge Integration Limited](https://www.k-int.com/) - Contact: [Ian Ibbotson](mailto:ian.ibbotson@k-int.com)
- - [Open Commons Consortium (OCC)](http://occ-data.org/) - Contacts: [Walt Wells](mailto:walt@occ-data.org) and [Zac Flamig](mailto:zflamig@uchicago.edu) 
+ - [Open Commons Consortium (OCC)](http://occ-data.org/) - Contacts: [Zac Flamig](mailto:zflamig@uchicago.edu) 
 
 NOAA Big Data Project (BDP) Contacts:
 - [Ed Kearns, NOAA's Big Data Project](mailto:Ed.Kearns@noaa.gov)
