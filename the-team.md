@@ -5,7 +5,7 @@ Team Members:
  - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contact: [Rainer Kaltenberger](mailto:Rainer.Kaltenberger@zamg.ac.at)
  - [HoneycombIQ](http://www.honeycombiq.com/) - Contacts: [Elysa Jones](mailto:ejones@honeycombIQ.com) and [Stephen Phillips](mailto:sphillips@honeycombIQ.com)
  - [Hong Kong Observatory (HKO, a WMO Centre)](http://www.hko.gov.hk/) - Contacts: [Armstrong Cheng](mailto:yccheng@hko.gov.hk) and [Yu Fai Tong](mailto:yftong@hko.gov.hk)
- - [IBM](https://aws.amazon.com/) and [The Weather Company (TWC)](http://www.theweathercompany.com/) - Contacts: [Ian Miller](ianmille@us.ibm.com) and [Jason Geer](mailto:jgeer@us.ibm.com) 
+ - [IBM](https://aws.amazon.com/) and [The Weather Company (TWC)](http://www.theweathercompany.com/) - Contacts: [Ian Miller](mailto:ianmille@us.ibm.com) and [Jason Geer](mailto:jgeer@us.ibm.com) 
  - [Knowledge Integration Limited](https://www.k-int.com/) - Contact: [Ian Ibbotson](mailto:ian.ibbotson@k-int.com)
  - [Open Commons Consortium (OCC)](http://occ-data.org/) - Contact: [Zac Flamig](mailto:zflamig@uchicago.edu) 
 
