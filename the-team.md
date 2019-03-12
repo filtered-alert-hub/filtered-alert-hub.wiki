@@ -3,7 +3,7 @@ Team Members:
  - [AccuWeather](https://www.accuweather.com/) - Contacts: [Jonathan Porter](mailto:Jonathan.Porter@accuweather.com) and [Matthew Alto](mailto:Matthew.Alto@accuweather.com)
  - [Amazon Web Services (AWS)](https://aws.amazon.com/) - Contacts: [Jed Sundwall](mailto:jed@amazon.de)
  - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contact: [Rainer Kaltenberger](mailto:Rainer.Kaltenberger@zamg.ac.at)
- - [Facebook](https://www.meteoalarm.eu/) - Contact: [Alex Pompe](mailto:alexpompe@fb.com)
+ - [Facebook](https://www.facebook.com/dataforgood/) - Contact: [Alex Pompe](mailto:alexpompe@fb.com)
  - [Hong Kong Observatory (HKO, a WMO Centre)](http://www.hko.gov.hk/) - Contacts: [Armstrong Cheng](mailto:yccheng@hko.gov.hk) and [Yu Fai Tong](mailto:yftong@hko.gov.hk)
  - [IBM](https://aws.amazon.com/) and [The Weather Company (TWC)](http://www.theweathercompany.com/) - Contacts: [Ian Miller](mailto:ianmille@us.ibm.com) 
  - [Knowledge Integration Limited](https://www.k-int.com/) - Contact: [Ian Ibbotson](mailto:ian.ibbotson@k-int.com)
