@@ -5,7 +5,7 @@ Team Members:
  - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contact: [Rainer Kaltenberger](mailto:Rainer.Kaltenberger@zamg.ac.at)
  - [Facebook](https://www.facebook.com/dataforgood/) - Contact: [Alex Pompe](mailto:alexpompe@fb.com)
  - [Hong Kong Observatory (HKO, a WMO Centre)](http://www.hko.gov.hk/) - Contacts: [Armstrong Cheng](mailto:yccheng@hko.gov.hk) and [Yu Fai Tong](mailto:yftong@hko.gov.hk)
- - [IBM](https://aws.amazon.com/) and [The Weather Company (TWC)](http://www.theweathercompany.com/) - Contacts: [Ian Miller](mailto:ianmille@us.ibm.com) 
+ - [IBM](https://aws.amazon.com/) and [The Weather Company (TWC)](http://www.theweathercompany.com/) - Contacts: [Ian Miller](mailto:ianmille@us.ibm.com) and [Michael Grogan](michael.grogan@us.ibm.com)
  - [Knowledge Integration Limited](https://www.k-int.com/) - Contact: [Ian Ibbotson](mailto:ian.ibbotson@k-int.com)
  - [OASIS Emergency Management Technical Committee](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=emergency) - Chair: [Elysa Jones](mailto:elysajones@yahoo.com)
  - [Open Commons Consortium (OCC)](http://occ-data.org/) - Contact: [Zac Flamig](mailto:zflamig@uchicago.edu)
