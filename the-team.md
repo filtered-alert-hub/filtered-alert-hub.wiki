@@ -2,7 +2,7 @@ Team Members:
  - [Eliot Christian, Project Lead for Filtered Alert Hub](mailto:eliot.j.christian@gmail.com)	
  - [AccuWeather](https://www.accuweather.com/) - Contacts: [Jonathan Porter](mailto:Jonathan.Porter@accuweather.com) and [Matthew Alto](mailto:Matthew.Alto@accuweather.com)
  - [Amazon Web Services (AWS)](https://aws.amazon.com/) - Contacts: [Jed Sundwall](mailto:jed@amazon.de) and [Maggie Carter](mailto:maggcar@amazon.com)
- - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contact: [Rainer Kaltenberger](mailto:Rainer.Kaltenberger@zamg.ac.at)
+ - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contacts: [Rainer Kaltenberger](mailto:Rainer.Kaltenberger@zamg.ac.at) and [Thomas Spitaler](mailto:thomas@simplebytes.at)
  - [Facebook](https://www.facebook.com/dataforgood/) - Contact: [Alex Pompe](mailto:alexpompe@gmail.com)
  - [GDACS (Global Disaster Alerting Coordination System)](http://www.gdacs.org/) - Contact: [Alessandro Annunziato](mailto:alessandro.annunziato@ec.europa.eu) and [Tom de Groeve](mailto:tom.de-groeve@ec.europa.eu) 
  - [Hong Kong Observatory (HKO, a WMO Centre)](http://www.hko.gov.hk/) - Contacts: [Armstrong Cheng](mailto:yccheng@hko.gov.hk) and [Yu Fai Tong](mailto:yftong@hko.gov.hk)
