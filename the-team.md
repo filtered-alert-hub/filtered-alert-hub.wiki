@@ -10,7 +10,7 @@ Team Members:
  - [Knowledge Integration Limited](https://www.k-int.com/) - Contact: [Ian Ibbotson](mailto:ian.ibbotson@k-int.com)
  - [OASIS Emergency Management Technical Committee](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=emergency) - Chair: [Elysa Jones](mailto:elysajones@yahoo.com)
  - [Open Commons Consortium (OCC)](http://occ-data.org/) - Contact: [Zac Flamig](mailto:zflamig@uchicago.edu)
- - [Ramy Ahmed Fathy, Cairo University](mailto:ramy.ahmed@ieee.org)
+ - [Ramy Ahmed Fathy, ITU-T Study Group 20 on IoT and its Applications including Smart Cities and Communities](mailto:ramy.ahmed@ieee.org)
  - [USAID Office of Foreign Disaster Assistance (OFDA)](https://www.usaid.gov/who-we-are/organization/bureaus/bureau-democracy-conflict-and-humanitarian-assistance/office-us) - Contact: [Sezin Tokar](mailto:stokar@usaid.gov) 
 
 
