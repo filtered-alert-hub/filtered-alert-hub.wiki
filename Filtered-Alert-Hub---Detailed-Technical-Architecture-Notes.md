@@ -26,3 +26,22 @@ The CAPCollator database consists of the following tables
 * cc_user - Users
 * cc_user_role - User/Role link table
 * cc_web_hook - Web hooks registered - 1:M with cc_sub - one cc_sub has many cc_web_hook
+
+### feedfacade[dev] database structure
+
+* entry - an occurrence of an entry in a source feed - could be an alert, or could be a plain old ATOM or RSS entry
+* feed_event_log - A log of problems or other events with a log
+* feed_issue - an log of issues which keeps count - one row with a counter - EG we fail to connect - there is a connect-failed issue, this gets incremented every time we encounter the issue - there will be an event_log for each occurrence, feed_issue is a more human readable way to spot frequently occurring problems in a feed.
+* feed_topic - Feeds can have topics, 1 feed has many feed_topic
+* ff_role - User/Auth roles
+* ff_setting - Configuration settings
+* ff_user - Users
+* ff_user_role - User/Role link table
+* ff_pending_request - Not currently in use - pubsubhubub pending requests
+* source_feed - One row per source
+* source_feed_stats - Information about the number of failures, successes and entries harvested on each attempt. The basis of the histogram in the ff app.
+* source_tag - Tags added to the source.
+* subscription - Pubsubhubub subscriptions - not to be confused with CAP subscriptions
+* subscription_entry - as above
+* tag - A tag - one tag can appear against many source feeds
+* topic - A topic - one topic can appear against many source feeds
