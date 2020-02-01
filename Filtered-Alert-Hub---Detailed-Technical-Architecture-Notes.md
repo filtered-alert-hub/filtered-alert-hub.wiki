@@ -85,4 +85,18 @@ feedCheckerService keeps looking for the next feed that needs processing and iss
 
 If feedCheckerService [ChecksAFeed](https://github.com/SemwebServices/PubSubHubBubFacade/blob/master/feedFacade/grails-app/services/feedfacade/FeedCheckerService.groovy#L457) and discovers that there [are new entries](https://github.com/SemwebServices/PubSubHubBubFacade/blob/master/feedFacade/grails-app/services/feedfacade/FeedCheckerService.groovy#L558) it will call the [newEventService](https://github.com/SemwebServices/PubSubHubBubFacade/blob/master/feedFacade/grails-app/services/feedfacade/FeedCheckerService.groovy#L292) to handle the processing of a new entry. If there were [problems processing the feed](https://github.com/SemwebServices/PubSubHubBubFacade/blob/master/feedFacade/grails-app/services/feedfacade/FeedCheckerService.groovy#L316) then the relevant error is trapped and reported.
 
+#### New Entries detected
 
+When a new entry is detected as above, [newEventService](https://github.com/SemwebServices/PubSubHubBubFacade/blob/master/feedFacade/grails-app/services/feedfacade/NewEventService.groovy) is called to process the entry. New event service essentially just [publishes an event](https://github.com/SemwebServices/PubSubHubBubFacade/blob/master/feedFacade/grails-app/services/feedfacade/NewEventService.groovy#L67) to the RabbitMQ "CAPExchange" with the routing key [ATOM|RSS|Other]-SourceID and a number of other headers that consumers can use to select and filter the event. N.B. at this stage, we only know that there is a new Entry on a source, not what kind of entry it is - Sometimes we see ordinary ATOM or RSS messages that are not CAP events, all source feed entries are equal at this stage. 
+
+FeedFacade has done it's work at this stage - it's detected a new entry in a source feed (With some duplicate checking and other handy features) and emitted an event that lets downstream services know that we have detected an event. We have essentially turned an external Poll or Pull based feed into an internal push based event stream.
+
+### CAP Collator - loading the list of subscritions
+
+### CAPCollator - watching CAPExchange for new feed Entries and detecting new CAP Events
+
+### CAPCollator - processing new CAPEvents
+
+### CAPCollator - processing subscription matches
+
+### CAPCollator - publishing to S3
