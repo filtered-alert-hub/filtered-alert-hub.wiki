@@ -1,3 +1,7 @@
+# Author
+
+Ian Ibbotson (@ianibbo/ian.ibbotson@semweb.co)
+
 # Purpose
 
 This page is an attempt to explain the overall architecture of the alert-hub software. Our aim is to be detailed, but logically structured so that you can jump to the specific section you need, and find enough detail to be able to understand the code and it's place in the overall architecture.
@@ -45,3 +49,33 @@ The CAPCollator database consists of the following tables
 * subscription_entry - as above
 * tag - A tag - one tag can appear against many source feeds
 * topic - A topic - one topic can appear against many source feeds
+
+## ElasticSearch
+
+AlertHub needs to be able to quickly locate subscriptions by searching for subscriptions who's alert area overlap with the polygon provided in an alert. ElasticSearch provides a way to do this which follows the CQRS pattern - this means we can perform (and scale out) our spatial matching in isolation from the source of truth which is postgres. Essentially, Postgres is the write store for AlertHub, and ElasticSearch is the read store. In processing, we also maintain an ES index of actual alerts, this is not extensively used at the moment, but is  capable of supporting fully dynamic RSS feeds of alerts.
+
+## Docker
+
+Not specifically a component - but AlertHub deployments are managed by docker and docker swarm and some of the design decisions are made specifically to ease the way Docker expects services to fail-fast and be restarted by the control plane rather than have the app retry itself.
+
+# Use cases
+
+## FeedFacade 
+
+FeedFacade sourcecode can be found here: https://github.com/SemwebServices/PubSubHubBubFacade
+
+### Application startup
+
+FeedFacade is a SpringBoot2 application created using the Grails 4.0.1 framework. At startup the application will connect with RabbitMQ and PostgreSQL. If it is unable, startup fails. If connections are made, the application performs a check to synchronise it's domain class definitions (See https://github.com/SemwebServices/PubSubHubBubFacade/tree/master/feedFacade/grails-app/domain/feedfacade) with those in the application. Any changes needed are automatically applied. This means FeedFacade is a self-upgrading application, and a site wishing to upgrade will simply run a new version against an existing (or clean) database. N.B. Sites wishing to do blue/green deployments would normally copy the database and set up new credentials for the new version.
+
+### loading the initial set of source feeds
+
+After successful startup and connecting with the database and rabbit, feedFacade performs a number of checks, most importantly, loading the known list of source feeds. This process is triggered by 
+this [line in the app bootstrap file](https://github.com/SemwebServices/PubSubHubBubFacade/blob/master/feedFacade/grails-app/init/feedfacade/BootStrap.groovy#L21). this invokes the feedFacade [SourceListService](https://github.com/SemwebServices/PubSubHubBubFacade/blob/master/feedFacade/grails-app/services/feedfacade/SourceListService.groovy) which is responsible for loading a list of sources and populating the PostgreSQL database tables. The call to setUpSources can be repeated and on each repeated run, any newly defined sources in the target URL will be added to the database, and any changes to existing feeds will be added. Feeds are never removed however. When new feeds are added, they are added in a disabled state - IE when the system starts, it has a list of feeds which are defined (By the default list of sources), but not active.
+
+### Activating sources
+
+In order to start polling feeds a user will need to log on to the feedFacade console and click the "toggle" link under the "Enabled" column of the Alert Sources page OR use the Admin -> Enable All (operating) link which will enable all operating feeds. Activating a source does very little aside from updating the database to mark a feed as enabled.
+
+### Polling feeds
+
