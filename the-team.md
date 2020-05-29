@@ -16,7 +16,6 @@ Team Members:
 
 
 NOAA Big Data Project (BDP) Contacts:
-- [Ed Kearns, NOAA Chief Data Officer](mailto:Ed.Kearns@noaa.gov)
 - [Mark Paese, NOAA National Environmental Satellite, Data, and Information Service](mailto:mark.paese@noaa.gov)
 
 
