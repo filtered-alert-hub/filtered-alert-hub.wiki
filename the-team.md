@@ -6,7 +6,7 @@ Team Members:
  - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contacts: [Rainer Kaltenberger](mailto:Rainer.Kaltenberger@zamg.ac.at) and [Thomas Spitaler](mailto:thomas@simplebytes.at)
  - [Facebook](https://www.facebook.com/dataforgood/) - Contact: [Alex Pompe](mailto:alexpompe@gmail.com)
  - [GDACS (Global Disaster Alerting Coordination System)](http://www.gdacs.org/) - Contact: [Alessandro Annunziato](mailto:alessandro.annunziato@ec.europa.eu) and [Tom de Groeve](mailto:tom.de-groeve@ec.europa.eu) 
- - [Google Crisis Response](https://crisisresponse.google//) - Contacts: [Ruha Devanesan](mailto:ruhad@google.com), [Anshul Soni](mailto:anshulsoni@google.com), and [Bradley Goldstein](bradgold@google.com)
+ - [Google Crisis Response](https://crisisresponse.google/) - Contacts: [Ruha Devanesan](mailto:ruhad@google.com), [Anshul Soni](mailto:anshulsoni@google.com), and [Bradley Goldstein](bradgold@google.com)
  - [Hong Kong Observatory (HKO, a WMO Centre)](http://www.hko.gov.hk/) - Contacts: [Armstrong Cheng](mailto:yccheng@hko.gov.hk) and [Yu Fai Tong](mailto:yftong@hko.gov.hk)
  - [IBM](https://aws.amazon.com/) and [The Weather Company (TWC)](http://www.theweathercompany.com/) - Contact: [Michael Grogan](mailto:michael.grogan@us.ibm.com)
  - [Knowledge Integration Limited](https://www.k-int.com/) - Contact: [Ian Ibbotson](mailto:ian.ibbotson@k-int.com)
