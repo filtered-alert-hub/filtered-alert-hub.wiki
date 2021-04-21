@@ -4,7 +4,8 @@ Many countries worldwide are now using the Common Alerting Protocol (CAP) standa
 
 - [Filtered Alert Hub Flyer](https://drive.google.com/file/d/0B5FiAsl5yGbZUkxpTF9KaU1mUWM/view?usp=sharing) (single sheet)
 - [Filtered Alert Hub Design Document](https://drive.google.com/file/d/0B5FiAsl5yGbZVk45TkNDQS1BWEU/view?usp=sharing)
-- [References for the CAP Standard and Status of Implementations](http://preparecenter.org/resources/common-alerting-protocol-references)
+- [Status of CAP Implementation by Country](https://preparecenter.org/resource/cap-implementations-status-report/)
+- [References for the CAP Standard](https://www.preparecenter.org/resources/cap)
 
  
 
