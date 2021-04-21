@@ -1,7 +1,6 @@
 Team Members:
- - [Eliot Christian, Project Lead for Filtered Alert Hub](mailto:eliot.j.christian@gmail.com)	
+  - [Alert-Hub.Org CIC, Operator of Filtered Alert Hub](https://alert-hub.org/home.html) - Contacts: [Eliot Christian](mailto:eliot.j.christian@alert-hub.org), [Ian Ibbotson](mailto:ian.ibbotson@alert-hub.org)
  - [AccuWeather](https://www.accuweather.com/) - Contacts: [Jonathan Porter](mailto:Jonathan.Porter@accuweather.com) and [Matthew Alto](mailto:Matthew.Alto@accuweather.com)
- - [Alert-Hub.Org](https://alert-hub.org/) - Contact: [Ian Ibbotson](mailto:ian.ibbotson@k-int.com)
  - [Amazon Web Services (AWS)](https://aws.amazon.com/) - Contacts: [Ben West](mailto:btwest@amazon.com), [Grace Kitzmiller](mailto:gkitzmil@amazon.com), [Jed Sundwall](mailto:jed@amazon.de) and [Maggie Carter](mailto:maggcar@amazon.com)
  - [Brazil Meteorological Institute (INMET)](http://inmet.gov.br/) - Contact: [José Mauro de Rezende](mailto:jmauro.rezende@inmet.gov.br)
  - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contacts: [Rainer Kaltenberger](mailto:Rainer.Kaltenberger@zamg.ac.at) and [Thomas Spitaler](mailto:thomas@simplebytes.at)
@@ -14,9 +13,4 @@ Team Members:
  - [Open Commons Consortium (OCC)](http://occ-data.org/) - Contact: [Lea Salvatore](mailto:lea@occ-data.org)
  - [USAID Bureau for Humanitarian Assistance (BHA)](https://www.usaid.gov/who-we-are/organization/bureaus/bureau-humanitarian-assistance) - Contact: [Sezin Tokar](mailto:stokar@usaid.gov) 
 
-
-NOAA Big Data Project (BDP) Contacts:
-- [Mark Paese, NOAA National Environmental Satellite, Data, and Information Service](mailto:mark.paese@noaa.gov)
-
-
-Please contact [Eliot Christian](mailto:eliot.j.christian@gmail.com) about getting involved.
+Please contact [Eliot Christian](mailto:eliot.j.christian@alert-hub.org) about getting involved.
