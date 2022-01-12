@@ -1,7 +1,7 @@
 Team Members:
   - [Alert-Hub.Org CIC, Operator of Filtered Alert Hub](https://alert-hub.org/home.html) - Contacts: [Eliot Christian](mailto:eliot.j.christian@alert-hub.org), [Ian Ibbotson](mailto:ian.ibbotson@alert-hub.org)
  - [AccuWeather](https://www.accuweather.com/) - Contacts: [Jonathan Porter](mailto:Jonathan.Porter@accuweather.com) and [Matthew Alto](mailto:Matthew.Alto@accuweather.com)
- - [Amazon Web Services (AWS)](https://aws.amazon.com/) - Contacts: [Ben West](mailto:btwest@amazon.com), [Grace Kitzmiller](mailto:gkitzmil@amazon.com), [Jed Sundwall](mailto:jed@amazon.de) and [Maggie Carter](mailto:maggcar@amazon.com)
+ - [Amazon Web Services (AWS)](https://aws.amazon.com/) - Contacts: [Ben West](mailto:btwest@amazon.com), [Grace Kitzmiller](mailto:gkitzmil@amazon.com), [Jed Sundwall](mailto:jed@amazon.de) and [Matt Johannessen](mailto:mattjoha@amazon.com)
  - [Brazil Meteorological Institute (INMET)](http://inmet.gov.br/) - Contact: [José Mauro de Rezende](mailto:jmauro.rezende@inmet.gov.br)
  - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contacts: [Rainer Kaltenberger](mailto:Rainer.Kaltenberger@zamg.ac.at) and [Thomas Spitaler](mailto:thomas@simplebytes.at)
  - [Facebook](https://www.facebook.com/dataforgood/) - Contact: [Alex Pompe](mailto:alexpompe@gmail.com)
