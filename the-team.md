@@ -11,7 +11,6 @@ Team Members:
  - [IBM](https://aws.amazon.com/) and [The Weather Company (TWC)](http://www.theweathercompany.com/) - Contact: [Michael Grogan](mailto:michael.grogan@us.ibm.com)
  - [International Federation of Red Cross and Red Crescent Societies](https://ifrc.org/) - Contact: [Paola Yela](mailto:paola.yela@ifrc.org)
  - [OASIS Emergency Management Technical Committee](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=emergency) - Chair: [Elysa Jones](mailto:elysajones@yahoo.com)
- - [Open Commons Consortium (OCC)](http://occ-data.org/) - Contact: [Lea Salvatore](mailto:lea@occ-data.org)
  - [USAID Bureau for Humanitarian Assistance (BHA)](https://www.usaid.gov/who-we-are/organization/bureaus/bureau-humanitarian-assistance) - Contact: [Sezin Tokar](mailto:stokar@usaid.gov) 
 
 Please contact [Eliot Christian](mailto:eliot.j.christian@alert-hub.org) about getting involved.
