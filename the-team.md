@@ -1,11 +1,11 @@
 Team Members:
-  - [Alert-Hub.Org CIC, Operator of Filtered Alert Hub](https://alert-hub.org/home.html) - Contacts: [Eliot Christian](mailto:eliot.j.christian@alert-hub.org), [Ian Ibbotson](mailto:ian.ibbotson@alert-hub.org)
+  - [Alert-Hub.Org CIC, Operator of Filtered Alert Hub](https://alert-hub.org/home.html) - Contacts: [Eliot Christian](mailto:eliot.j.christian@alert-hub.org) and [Ian Ibbotson](mailto:ian.ibbotson@alert-hub.org)
  - [AccuWeather](https://www.accuweather.com/) - Contacts: [Jonathan Porter](mailto:Jonathan.Porter@accuweather.com) and [Matthew Alto](mailto:Matthew.Alto@accuweather.com)
  - [Amazon Web Services (AWS)](https://aws.amazon.com/) - Contacts: [Ben West](mailto:btwest@amazon.com), [Jed Sundwall](mailto:jed@amazon.de) and [Matt Johannessen](mailto:mattjoha@amazon.com)
  - [Brazil Meteorological Institute (INMET)](http://inmet.gov.br/) - Contact: [José Mauro de Rezende](mailto:jmauro.rezende@inmet.gov.br)
- - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contacts: [Rainer Kaltenberger](mailto:Rainer.Kaltenberger@zamg.ac.at) and [Thomas Spitaler](mailto:thomas@simplebytes.at)
+ - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contact: [Thomas Spitaler](mailto:thomas@simplebytes.at)
  - [Facebook](https://www.facebook.com/dataforgood/) - Contact: [Alex Pompe](mailto:alexpompe@gmail.com)
- - [GDACS (Global Disaster Alerting Coordination System)](http://www.gdacs.org/) - Contact: [Alessandro Annunziato](mailto:alessandro.annunziato@ec.europa.eu) and [Tom de Groeve](mailto:tom.de-groeve@ec.europa.eu) 
+ - [GDACS (Global Disaster Alerting Coordination System)](http://www.gdacs.org/) - Contact: [Daniele Galliano](mailto:daniele.galliano@ec.europa.eu) 
  - [Google Public Alerts](https://crisisresponse.google/) - Contact: [TBD]
  - [Hong Kong Observatory (HKO, a WMO Centre)](http://www.hko.gov.hk/) - Contacts: [Armstrong Cheng](mailto:yccheng@hko.gov.hk) and [Yu Fai Tong](mailto:yftong@hko.gov.hk)
  - [IBM](https://aws.amazon.com/) and [The Weather Company (TWC)](http://www.theweathercompany.com/) - Contact: [Michael Grogan](mailto:michael.grogan@us.ibm.com)
