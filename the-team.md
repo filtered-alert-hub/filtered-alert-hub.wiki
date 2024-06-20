@@ -6,7 +6,7 @@ Team Members:
  - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contact: [Thomas Spitaler](mailto:thomas@simplebytes.at)
  - [Facebook](https://www.facebook.com/dataforgood/) - Contact: [Alex Pompe](mailto:alexpompe@gmail.com)
  - [GDACS (Global Disaster Alerting Coordination System)](http://www.gdacs.org/) - Contact: [Daniele Galliano](mailto:daniele.galliano@ec.europa.eu) 
- - [Google Public Alerts](https://crisisresponse.google/) - Contacts: Kasia Mohammed](mailto:kasiajm@google.com) [Lior Cohen](mailto:clior@google.com) [Novita Mayasari](mailto:novitam@google.com) [Valeria Helfand](mailto:vhelfand@google.com) and [Yoli Spigland](mailto:yaelsp@google.com)
+ - [Google Public Alerts](https://crisisresponse.google/) - Contacts: [Kasia Mohammed](mailto:kasiajm@google.com) [Lior Cohen](mailto:clior@google.com) [Novita Mayasari](mailto:novitam@google.com) [Valeria Helfand](mailto:vhelfand@google.com) and [Yoli Spigland](mailto:yaelsp@google.com)
  - [Hong Kong Observatory (HKO, a WMO Centre)](http://www.hko.gov.hk/) - Contacts: [Armstrong Cheng](mailto:yccheng@hko.gov.hk) and [Yu Fai Tong](mailto:yftong@hko.gov.hk)
  - [The Weather Company (TWC)](http://www.theweathercompany.com/) - Contact: [Michael Grogan](mailto:michael.grogan@weather.com)
  - [International Federation of Red Cross and Red Crescent Societies](https://ifrc.org/) - Contact: [Paola Yela](mailto:paola.yela@ifrc.org)
