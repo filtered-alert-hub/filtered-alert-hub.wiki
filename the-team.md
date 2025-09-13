@@ -1,5 +1,5 @@
 Team Members:
-  - [Alert-Hub.Org CIC, Operator of Filtered Alert Hub](https://alert-hub.org/home.html) - Contacts: [Eliot Christian](mailto:eliot.j.christian@alert-hub.org) and [Ian Ibbotson](mailto:ian.ibbotson@alert-hub.org)
+  - [Alert-Hub.Org CIC, Operator of Filtered Alert Hub](https://alert-hub.org) - Contacts: [Eliot Christian](mailto:eliot.j.christian@alert-hub.org) and [Ian Ibbotson](mailto:ian.ibbotson@alert-hub.org)
  - [AccuWeather](https://www.accuweather.com/) - Contacts: [Jonathan Porter](mailto:Jonathan.Porter@accuweather.com) and [Matthew Alto](mailto:Matthew.Alto@accuweather.com)
  - [Amazon Web Services (AWS)](https://aws.amazon.com/) - Contacts: [Ben West](mailto:btwest@amazon.com), [Jed Sundwall](mailto:jed@amazon.de) and [Matt Johannessen](mailto:mattjoha@amazon.com)
  - [Brazil Meteorological Institute (INMET)](http://inmet.gov.br/) - Contact: [José Mauro de Rezende](mailto:jmauro.rezende@inmet.gov.br)
