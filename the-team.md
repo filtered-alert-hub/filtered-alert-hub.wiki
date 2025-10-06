@@ -6,7 +6,7 @@ Team Members:
  - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contacts: [Thomas Spitaler](mailto:thomas@simplebytes.at) and [Joseph Siegl](mailto:joseph.siegl@geosphere.at)
  - [Facebook](https://www.facebook.com/dataforgood/) - Contact: [Alex Pompe](mailto:alexpompe@gmail.com)
  - [GDACS (Global Disaster Alerting Coordination System)](http://www.gdacs.org/) - Contact: [Daniele Galliano](mailto:daniele.galliano@ec.europa.eu) 
- - [Google Public Alerts](https://crisisresponse.google/) - Contacts: [Kasia Mohammed](mailto:kasiajm@google.com) [Lior Cohen](mailto:clior@google.com) [Novita Mayasari](mailto:novitam@google.com) and [Valeria Helfand](mailto:vhelfand@google.com)
+ - [Google Public Alerts](https://crisisresponse.google/) - Contacts: [Kasia Mohammed](mailto:kasiajm@google.com) [Lior Cohen](mailto:clior@google.com) [Maca Piombi](mailto:macarenapiombi@google.com>) [Novita Mayasari](mailto:novitam@google.com) and [Valeria Helfand](mailto:vhelfand@google.com)
  - [Hong Kong Observatory (HKO, a WMO Centre)](http://www.hko.gov.hk/) - Contacts: [Armstrong Cheng](mailto:yccheng@hko.gov.hk) and [Yu Fai Tong](mailto:yftong@hko.gov.hk)
  - [International Federation of Red Cross and Red Crescent Societies](https://ifrc.org/) - Contact: [Paola Yela](mailto:paola.yela@ifrc.org)
  - [KDE](https://kde.org) - Contact: [Volker Krause](mailto:vkrause@kde.org)
