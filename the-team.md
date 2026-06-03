@@ -6,7 +6,7 @@ Team Members:
  - [EUMETNET MeteoAlarm](https://www.meteoalarm.eu/) - Contacts: [Thomas Spitaler](mailto:thomas@simplebytes.at) and [Joseph Siegl](mailto:joseph.siegl@geosphere.at)
  - [GDACS (Global Disaster Alerting Coordination System)](http://www.gdacs.org/) - Contact: [Daniele Galliano](mailto:daniele.galliano@ec.europa.eu) 
  - [Google Public Alerts](https://crisisresponse.google/) - Contacts: [Emily Reinstein](mailto:kasiajm@google.com) [Victoria Baxter](mailto:baxtervictoria@google.com) [Novita Mayasari](mailto:novitam@google.com) [Lior Cohen](mailto:clior@google.com) and [Valeria Helfand](mailto:vhelfand@google.com)
- - [Hong Kong Observatory (HKO, a WMO Centre)](http://www.hko.gov.hk/) - Contacts: [Armstrong Cheng](mailto:yccheng@hko.gov.hk) and [Yu Fai Tong](mailto:yftong@hko.gov.hk)
+ - [Hong Kong Observatory (HKO, a WMO Centre)](http://www.hko.gov.hk/) - Contacts: [Tina Tam](mailto:hctam@hko.gov.hk) [Yu Fai Tong](mailto:yftong@hko.gov.hk)and [Armstrong Cheng](mailto:yccheng@hko.gov.hk)
  - [International Federation of Red Cross and Red Crescent Societies](https://ifrc.org/) - Contact: [Paola Yela](mailto:paola.yela@ifrc.org)
  - [KDE](https://kde.org) - Contact: [Volker Krause](mailto:vkrause@kde.org)
  - [MeteoBlue](https://content.meteoblue.com/en/about-us) - Contact: [Leo Rocher](mailto:leo.rocher@meteoblue.com)
